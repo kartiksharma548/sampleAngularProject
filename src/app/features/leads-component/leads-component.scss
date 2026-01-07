@@ -1,0 +1,48 @@
+.full-width {
+    width: 100%;
+}
+
+.leads-card {
+    margin: 20px;
+    padding: 10px;
+}
+
+.icon {
+    margin-right: 6px;
+}
+
+mat-chip {
+    font-weight: bold;
+    color: white;
+}
+
+.status-New {
+    background-color: #2196f3;
+}
+
+.status-In\ Progress {
+    background-color: #ff9800;
+}
+
+.status-Won {
+    background-color: #4caf50;
+}
+
+.status-Lost {
+    background-color: #f44336;
+}
+
+.clickable {
+    cursor: pointer;
+    transition: background 0.2s ease-in-out;
+}
+
+.clickable:hover {
+    background: #f5f5f5;
+}
+
+.selected {
+    background: #e3f2fd !important;
+    /* light blue highlight */
+    font-weight: 500;
+}

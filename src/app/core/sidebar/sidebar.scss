@@ -1,0 +1,16 @@
+ .sidenav-container {
+      height: 100vh;
+    }
+    mat-sidenav {
+      width: 220px;
+    }
+    .main-content {
+      padding: 20px;
+    }
+    .menu-btn {
+      margin-right: 10px;
+    }
+    a.active {
+      background: rgba(0, 0, 0, 0.1);
+      font-weight: bold;
+    }
